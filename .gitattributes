@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.min.js -diff
+*.map -diff
+
+# Not in the release package (git archive).
+.github export-ignore
+.gitattributes export-ignore
+tests export-ignore
+lang/sr_lt export-ignore
+lang/sr_cr export-ignore
+TODO.md export-ignore

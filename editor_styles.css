@@ -1,0 +1,11 @@
+.gear-embed {
+    box-sizing: border-box;
+    min-height: 120px;
+    margin: 0.5rem 0;
+    padding: 2.5rem 1rem;
+    border: 2px dashed #6366f1;
+    border-radius: 0.5rem;
+    background: #1a1a2e;
+    color: #e5e7eb;
+    text-align: center;
+}
